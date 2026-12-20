@@ -17,17 +17,17 @@ Linux/Mac: `bash setup.sh`   |   Windows: `setup.bat`
 - `experiments.py` (all thesis experiments), `make_figures.py`, `build_thesis.py` (thesis PDF)
 
 ## Structure
-- `flguard/math_utils.py`  : Delta, norm, median, cosine, robust z-score (MAD)
-- `flguard/checks.py`      : integrity, norm, direction, layerwise, and loss checks
-- `flguard/trust.py`       : asymmetric trust score
-- `flguard/aggregate.py`   : norm clipping + weighted FedAvg
-- `flguard/guard.py`       : ties everything together (`FLGuard`)
-- `flguard/adapters.py`    : PyTorch <-> framework (`requirements-torch.txt`)
-- `flguard/attacks.py`, `model.py`, `data.py`, `simulate.py` : NumPy simulation
+- `lims_fl/math_utils.py`  : Delta, norm, median, cosine, robust z-score (MAD)
+- `lims_fl/checks.py`      : integrity, norm, direction, layerwise, and loss checks
+- `lims_fl/trust.py`       : asymmetric trust score
+- `lims_fl/aggregate.py`   : norm clipping + weighted FedAvg
+- `lims_fl/guard.py`       : ties everything together (`FLGuard`)
+- `lims_fl/adapters.py`    : PyTorch <-> framework (`requirements-torch.txt`)
+- `lims_fl/attacks.py`, `model.py`, `data.py`, `simulate.py` : NumPy simulation
 - `tests/test_math.py`     : math tests (worked example, gradient check)
 
 ## Adding a Custom Check
-    from flguard import FLGuard, Check
+    from lims_fl import FLGuard, Check
     class MyCheck(Check):
         def run(self, ctx):             # ctx.U = updates, ctx.ids = client ids
             return {client_id: "reason"}

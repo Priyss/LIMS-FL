@@ -1,8 +1,8 @@
 import unittest
 import numpy as np
-from flguard import FLGuard, math_utils as M, model
-from flguard.aggregate import clipped_fedavg
-from flguard.trust import TrustTracker
+from lims_fl import FLGuard, math_utils as M, model
+from lims_fl.aggregate import clipped_fedavg
+from lims_fl.trust import TrustTracker
 
 G = {"w": np.zeros(2)}
 EX = {i: {"w": np.array(v, float)} for i, v in

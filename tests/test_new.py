@@ -1,9 +1,9 @@
 import unittest
 import numpy as np
-from flguard import FLGuard, math_utils as M
-from flguard.baselines import aggregate
-from flguard.sketch import CountSketch
-from flguard.tasks import TextTask, AudioTask, ImageTask
+from lims_fl import FLGuard, math_utils as M
+from lims_fl.baselines import aggregate
+from lims_fl.sketch import CountSketch
+from lims_fl.tasks import TextTask, AudioTask, ImageTask
 
 
 class TestSketch(unittest.TestCase):

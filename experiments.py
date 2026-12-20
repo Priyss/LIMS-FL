@@ -7,8 +7,8 @@ import time
 from itertools import product
 from multiprocessing import Pool
 import numpy as np
-from flguard.attacks import ATTACKS
-from flguard.simulate import run, METHODS
+from lims_fl.attacks import ATTACKS
+from lims_fl.simulate import run, METHODS
 
 TASKS = ["image", "text", "audio"]
 OFF = dict(use_norm=False, use_direction=False, per_layer=False, use_loss=False, use_trust=False)
@@ -72,8 +72,8 @@ def sweep_jobs():
 
 def sketch_error():
     """Sketch approximation error (asli text-task updates) + timing (synthetic bade vectors)."""
-    from flguard import math_utils as M
-    from flguard.sketch import CountSketch
+    from lims_fl import math_utils as M
+    from lims_fl.sketch import CountSketch
     snap = {}
     run("none", "guard", False, 0, "text", rounds=6, on_round=lambda r, b, rep, a, g, ws: snap.update(g=g, ws=ws) if r == 4 else None)
     g, ws = snap["g"], snap["ws"]

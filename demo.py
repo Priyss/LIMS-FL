@@ -6,8 +6,8 @@ import argparse
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from flguard.attacks import ATTACKS
-from flguard.simulate import run
+from lims_fl.attacks import ATTACKS
+from lims_fl.simulate import run
 
 
 def show(r, bad, rep, acc, *_):
