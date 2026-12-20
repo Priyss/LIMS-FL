@@ -1,4 +1,4 @@
-# FLGuard: Filtering Malicious Updates Before Aggregation in Federated Learning
+# LIMS-FL: Filtering Malicious Updates Before Aggregation in Federated Learning
 
 ## Setup (one-time)
 Linux/Mac: `bash setup.sh`   |   Windows: `setup.bat`
