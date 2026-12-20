@@ -1,0 +1,3 @@
+# Optional: sirf PyTorch models ke liye
+-r requirements.txt
+torch>=2.2
